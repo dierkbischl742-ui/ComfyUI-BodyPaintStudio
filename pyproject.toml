@@ -11,4 +11,5 @@ dependencies = []
 Repository = "https://github.com/dierkbischl742-ui/ComfyUI-BodyPaintStudio"
 
 [tool.comfy]
+PublisherId = "xueyin"
 DisplayName = "人体彩绘 · Studio"
