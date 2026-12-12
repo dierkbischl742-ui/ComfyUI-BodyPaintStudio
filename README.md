@@ -399,7 +399,7 @@ ComfyUI-BodyPaintStudio/
 │  ├─ panel_dom.js             面板 DOM 构建（与 ComfyUI 解耦，预览页复用）
 │  ├─ studio_spec.js           由 studio_spec.py 生成，请勿手改
 │  └─ panel.css                深紫分区面板样式
-├─ workflows/示例_人体彩绘.json  只含本节点的示例工作流（可直接拖进 ComfyUI）
+├─ workflows/example_bodypaint.json  只含本节点的示例工作流（可直接拖进 ComfyUI）
 ├─ tools/gen_web_spec.py  重新生成 studio_spec.js
 ├─ tools/preview.html     离线预览面板
 ├─ tools/make_demo_workflow.py  生成示例工作流
